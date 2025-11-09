@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "make": "Ford",
+    "model": "F-150 Raptor",
+    "year": 2024,
+    "type": "Pick-up Truck",
+    "price": 78000,
+    "mileage": 15,
+    "image": "https://www.thedrive.com/uploads/2022/07/15/F-150-Raptor-R-Hero-5.jpg?auto=webp"
+  },
+  {
+    "id": 2,
+    "make": "RAM",
+    "model": "1500 TRX",
+    "year": 2023,
+    "type": "Pick-up Truck",
+    "price": 95000,
+    "mileage": 1500,
+    "image": "https://tse3.mm.bing.net/th/id/OIP.5-HHgmHpWLyie47nc7eAWwHaEK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 3,
+    "make": "Chevrolet",
+    "model": "Silverado 1500",
+    "year": 2024,
+    "type": "Pick-up Truck",
+    "price": 62000,
+    "mileage": 50,
+    "image": "https://th.bing.com/th/id/OIP.7j7p3kOUEbAR_9Gqde-l8gHaFI?o=7&cb=ucfimg2rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 4,
+    "make": "Jeep",
+    "model": "Wrangler Rubicon",
+    "year": 2024,
+    "type": "Jeep",
+    "price": 55000,
+    "mileage": 120,
+    "image": "https://www.hdcarwallpapers.com/walls/jeep_wrangler_unlimited_rubicon_392_2024-HD.jpg"
+  },
+  {
+    "id": 5,
+    "make": "Jeep",
+    "model": "Gladiator",
+    "year": 2023,
+    "type": "Jeep",
+    "price": 51000,
+    "mileage": 4000,
+    "image": "https://media.ed.edmunds-media.com/jeep/gladiator/2021/oem/2021_jeep_gladiator_crew-cab-pickup_high-altitude_fq_oem_1_1280.jpg"
+  },
+  {
+    "id": 6,
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "year": 2024,
+    "type": "Jeep",
+    "price": 60000,
+    "mileage": 200,
+    "image": "https://i.gaw.to/vehicles/photos/40/34/403464-2024-jeep-grand-cherokee.jpg"
+  },
+  {
+    "id": 7,
+    "make": "Chevrolet",
+    "model": "Tahoe",
+    "year": 2024,
+    "type": "Full-size SUV",
+    "price": 72000,
+    "mileage": 300,
+    "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/03/796403.jpg"
+  },
+  {
+    "id": 8,
+    "make": "Cadillac",
+    "model": "Escalade",
+    "year": 2023,
+    "type": "Full-size SUV",
+    "price": 105000,
+    "mileage": 5000,
+    "image": "https://cadillacspecsnews.com/wp-content/uploads/2023/06/2025-Cadillac-Escalade-EXT-Specs.jpg"
+  },
+  {
+    "id": 9,
+    "make": "Ford",
+    "model": "Expedition",
+    "year": 2024,
+    "type": "Full-size SUV",
+    "price": 75000,
+    "mileage": 100,
+    "image": "https://www.motortrend.com/uploads/2022/11/2023-Ford-Expedition-Stealth-Edition-Performance-Package-front-three-quarter-view-22.jpg"
+  },
+  {
+    "id": 10,
+    "make": "GMC",
+    "model": "Yukon Denali",
+    "year": 2023,
+    "type": "Full-size SUV",
+    "price": 88000,
+    "mileage": 2500,
+    "image": "https://tse1.mm.bing.net/th/id/OIP.Z72IuEB8rYeWzBtjb8CKwgHaFR?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=474&h=337&rs=1&o=7&rm=3"
+  }
+]
